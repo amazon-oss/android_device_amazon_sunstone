@@ -18,11 +18,15 @@ $(call inherit-product, frameworks/native/build/phone-xhdpi-4096-dalvik-heap.mk)
 # Audio
 PRODUCT_PACKAGES += \
     android.hardware.audio.effect@6.0-impl:32 \
+    android.hardware.audio@6.0-impl:32 \
     android.hardware.bluetooth.audio-impl:32 \
     audio.bluetooth.default:32 \
+    audio.primary.amazon_wrapper \
     audio.r_submix.default:32 \
     audio.usb.default:32 \
     fireos.hardware.audio.service
+
+$(call soong_config_set,amazon_audio,hal_version,v30)
 
 PRODUCT_COPY_FILES += \
     $(call find-copy-subdir-files,*,$(LOCAL_PATH)/configs/audio/,$(TARGET_COPY_OUT_VENDOR)/etc)

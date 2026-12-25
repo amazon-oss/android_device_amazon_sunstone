@@ -55,11 +55,6 @@
         <fqname>@2.0::ISensors/default</fqname>
     </hal>
     <hal format="hidl">
-        <name>fireos.hardware.audio</name>
-        <transport>hwbinder</transport>
-        <fqname>@6.0::IDevicesFactory/default</fqname>
-    </hal>
-    <hal format="hidl">
         <name>fireos.hardware.audiosignalprocessor</name>
         <transport>hwbinder</transport>
         <fqname>@1.1::IHalAudioSignalProcessor/default</fqname>

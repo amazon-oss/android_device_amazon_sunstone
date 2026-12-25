@@ -50,14 +50,14 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('libpuresoftkeymasterdevice.so', 'libpuresoftkeymasterdevice-v30.so')
         .replace_needed('libsoft_attestation_cert.so', 'libsoft_attestation_cert-v30.so'),
     ('vendor/lib/android.hardware.audio.common-util-v30.so', 'vendor/lib/android.hardware.audio.common@6.0-util-v30.so',
-     'vendor/lib/hw/audio.primary.mt8188.so', 'vendor/lib/hw/fireos.hardware.audio@6.0-impl.so',
-     'vendor/lib/libasp.so', 'vendor/lib/libaudioprimarydevicehalifclient.so', 'vendor/lib/libedgeflow_core.so',
+     'vendor/lib/hw/audio.primary_amazon.mt8188.so', 'vendor/lib/libasp.so',
+     'vendor/lib/libaudioprimarydevicehalifclient.so', 'vendor/lib/libedgeflow_core.so',
      'vendor/lib/libtensorflowlite_c-v30.so'): blob_fixup()
         .replace_needed('android.hardware.audio.common-util.so', 'android.hardware.audio.common-util-v30.so')
         .replace_needed('android.hardware.audio.common@6.0-util.so', 'android.hardware.audio.common@6.0-util-v30.so')
         .replace_needed('libmedia_helper.so', 'libmedia_helper-v30.so')
         .replace_needed('libtensorflowlite_c.so', 'libtensorflowlite_c-v30.so'),
-    ('vendor/lib/hw/fireos.hardware.audio@6.0-impl.so', 'vendor/lib64/hw/android.hardware.camera.provider@2.6-impl-mediatek.so',
+    ('vendor/lib64/hw/android.hardware.camera.provider@2.6-impl-mediatek.so',
      'vendor/lib64/hw/vendor.mediatek.hardware.pq@2.6-impl.so',
      'vendor/lib64/libmtkcam_hal_android_app_cbadaptor.so'): blob_fixup()
         .replace_needed('libutils.so', 'libutils-v32.so'),

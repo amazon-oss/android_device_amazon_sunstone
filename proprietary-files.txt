@@ -4,8 +4,7 @@
 system/apex/com.android.vndk.current/lib/libmedia_helper.so:vendor/lib/libmedia_helper-v30.so;FIX_SONAME
 vendor/lib/android.hardware.audio.common-util.so:vendor/lib/android.hardware.audio.common-util-v30.so;FIX_SONAME
 vendor/lib/android.hardware.audio.common@6.0-util.so:vendor/lib/android.hardware.audio.common@6.0-util-v30.so;FIX_SONAME
-vendor/lib/hw/audio.primary.mt8188.so
-vendor/lib/hw/fireos.hardware.audio@6.0-impl.so
+vendor/lib/hw/audio.primary.mt8188.so:vendor/lib/hw/audio.primary_amazon.mt8188.so;FIX_SONAME
 vendor/lib/hw/fireos.hardware.audiosignalprocessor@1.0-impl.so
 vendor/lib/hw/fireos.hardware.audiosignalprocessor@1.1-impl.so
 vendor/lib/libasp.so
